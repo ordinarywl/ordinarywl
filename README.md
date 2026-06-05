@@ -3,7 +3,13 @@
 
 - 🔭 I’m currently working on **UCAS**
 
-- 👯 I’m looking to collaborate on **parallel manipulators**
+- 🌱 I’m currently conducting research **on the topic of obstacle avoidance for parallel manipulators.**
+
+- 👯 I’m looking to collaborate **related to parallel manipulators.**
+
+- 🤝 I’m looking for help with **parallel manipulators.**
+
+- 📫 How to reach me **ywl2019097@163.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
