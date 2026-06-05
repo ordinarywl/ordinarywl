@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Weilong</h1>
 <h3 align="center">My work encompasses multiobjective trajectory optimization, data-driven motion control utilizing reinforcement learning, and their adaptive applications in high-speed industrial manufacturing tasks. My research interests include the dynamics modeling of parallel manipulators.</h3>
 
-- 🔭 I’m currently working on **UCAS**
+- 🔭 I’m currently working on **UCAS.**
 
-- 🌱 I’m currently conducting research **on the topic of obstacle avoidance for parallel manipulators.**
+- 🌱 I’m currently conducting research on the **topic of obstacle avoidance for parallel manipulators.**
 
-- 👯 I’m looking to collaborate **related to parallel manipulators.**
+- 👯 I’m looking to collaborate related to **parallel manipulators.**
 
 - 🤝 I’m looking for help with **parallel manipulators.**
 
